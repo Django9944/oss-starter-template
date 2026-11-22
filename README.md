@@ -1,3 +1,7 @@
+<!--
+模板使用提示：点击 "Use this template" 创建新仓库后，建议等待约 20 秒待云端 "Bootstrap From Template"
+Action 自动完成占位符与标签初始化后再推送本地提交（或首次推送前先执行 `git pull --rebase`）。
+-->
 <div align="center">
 
 # <Project Name>
@@ -8,6 +12,8 @@
 [![Release](https://img.shields.io/github/v/release/Django9944/<REPO>?style=flat-square)](https://github.com/Django9944/<REPO>/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-%40angusyoung9944-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/953288159876239420)
+
+**简体中文 · [English](README.en.md)**
 
 **[Docs](docs/README.md) · [Vision](VISION.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/Django9944/<REPO>/discussions)**
 
@@ -76,6 +82,7 @@ cd <REPO>
 | 架构与 Agent 指南 | [AGENTS.md](AGENTS.md) |
 | 路线图与合并边界 | [VISION.md](VISION.md) |
 | 贡献指南与规范 | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| 社区行为准则 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 
 ## Contributing & Community
 

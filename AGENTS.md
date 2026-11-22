@@ -35,9 +35,11 @@ Update these placeholders for the concrete tech stack (matching `.nvmrc` / `pypr
 - Follow Conventional Commits for PR titles: `feat|fix|docs|refactor|perf|test|build|ci|chore|revert(scope): concise outcome`.
 - **Human ownership is mandatory**: AI agents must NEVER check or attest to human review/readiness checkboxes in PR descriptions on behalf of the human owner.
 - Keep commits/PRs focused on one topic; never commit credentials, local scratch plans, or unrelated cleanups.
+- **Language & localization**: Keep code identifiers, commit messages, PR titles, and engineering governance files in English. Keep user-facing documentation synchronized across [README.md](README.md) (Simplified Chinese) and [README.en.md](README.en.md) (English).
 
 ## Scoped Guides
 
 - Contribution workflow & PR limits: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Product scope & won't-merge list: [VISION.md](VISION.md)
 - Security boundary & threat model: [SECURITY.md](SECURITY.md)
+- Community standards: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
