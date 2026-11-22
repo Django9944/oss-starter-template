@@ -6,7 +6,7 @@ Thanks for helping build `<Project Name>`! Please review [VISION.md](VISION.md) 
 
 | Situation | Where to go | Notes |
 | :--- | :--- | :--- |
-| Usage question / setup help | [GitHub Discussions](https://github.com/Django9944/<REPO>/discussions) | Do not open a Bug Issue for support questions; Discord: `@angusyoung9944` |
+| Usage question / setup help | [GitHub Discussions](https://github.com/Django9944/<REPO>/discussions) | Do not open a Bug Issue for support questions; [Discord @angusyoung9944](https://discord.com/users/953288159876239420) |
 | Bug or regression | [Bug Report Form](https://github.com/Django9944/<REPO>/issues/new?template=bug_report.yml) | Include version, OS, minimal repro, and observed evidence |
 | New feature / architecture change | [Feature Request](https://github.com/Django9944/<REPO>/issues/new?template=feature_request.yml) | Align on scope first before writing large PRs |
 | Security vulnerability | [SECURITY.md](SECURITY.md) | **Never** disclose security bugs in public issues |

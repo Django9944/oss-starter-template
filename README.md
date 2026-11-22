@@ -7,6 +7,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/Django9944/<REPO>/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/Django9944/<REPO>/actions)
 [![Release](https://img.shields.io/github/v/release/Django9944/<REPO>?style=flat-square)](https://github.com/Django9944/<REPO>/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-%40angusyoung9944-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/953288159876239420)
 
 **[Docs](docs/README.md) · [Vision](VISION.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/Django9944/<REPO>/discussions)**
 
@@ -82,7 +83,7 @@ cd <REPO>
 
 - 问题反馈与提案：[Issue Chooser](https://github.com/Django9944/<REPO>/issues/new/choose)
 - 社区讨论与答疑：[GitHub Discussions](https://github.com/Django9944/<REPO>/discussions)
-- 维护者联系：Discord `@angusyoung9944` · Email `angusyoung9944@gmail.com`
+- 维护者联系：[Discord @angusyoung9944](https://discord.com/users/953288159876239420) · Email [angusyoung9944@gmail.com](mailto:angusyoung9944@gmail.com)
 
 ## License
 
