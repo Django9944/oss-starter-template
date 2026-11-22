@@ -1,0 +1,20 @@
+# CODEOWNERS - Require explicit review for security, CI, and dependency boundaries.
+# Enable "Require review from Code Owners" and "Dismiss stale pull request approvals" in Branch Protection.
+
+* @Django9944
+
+# Security policy, governance, and review rules
+/.github/CODEOWNERS @Django9944
+/SECURITY.md @Django9944
+/VISION.md @Django9944
+
+# CI/CD workflows & automation
+/.github/workflows/ @Django9944
+/.github/actions/ @Django9944
+/.github/dependabot.yml @Django9944
+
+# Dependency manifests & lockfiles
+/package.json @Django9944
+/package-lock.json @Django9944
+/pnpm-lock.yaml @Django9944
+/pyproject.toml @Django9944

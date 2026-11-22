@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & Usage Help
+    url: https://github.com/Django9944/<REPO>/discussions
+    about: Please ask usage questions, setup help, or general troubleshooting in GitHub Discussions instead of opening a Bug Issue (Discord @angusyoung9944).
+  - name: 📝 Typo or Minor Docs Fix
+    url: https://github.com/Django9944/<REPO>/tree/main/docs
+    about: Found a typo? Please submit a pull request directly instead of opening an issue.
+  - name: 🔒 Security Vulnerability
+    url: https://github.com/Django9944/<REPO>/security/advisories/new
+    about: Report security issues privately via GitHub Security Advisories or angusyoung9944@gmail.com.

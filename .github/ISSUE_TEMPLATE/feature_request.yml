@@ -1,0 +1,38 @@
+name: Feature request / Design proposal
+description: Propose a problem to solve or an extension capability
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before proposing a core change, check `VISION.md` ("What We Will Not Merge") to see whether this belongs in an external plugin/extension instead of core.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the concrete user workflow bottleneck, not just an implementation idea.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution & alternatives considered
+      description: Describe the expected UX/API outcome and whether an external plugin could solve it.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Target layer
+      options:
+        - Core runtime / CLI
+        - Plugin / Extension SDK
+        - Documentation / Tooling
+        - Not sure
+    validations:
+      required: true
