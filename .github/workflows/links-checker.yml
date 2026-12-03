@@ -5,15 +5,17 @@ on:
   schedule:
     - cron: '0 0 1 * *'
 
-permissions:
-  contents: read
-  issues: write
+permissions: {}
 
 jobs:
   link_checker:
     if: ${{ github.repository != 'Django9944/oss-starter-template' }}
     name: Check Markdown links and maintain single rolling report issue
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
     env:
       REPORT_FILE: links-report.md
     steps:

@@ -9,7 +9,7 @@ and labels before pushing local commits (or run `git pull --rebase` first).
 
 ### <One-line value proposition: who this helps and what core problem it solves>
 
-[![CI](https://img.shields.io/github/actions/workflow/status/Django9944/<REPO>/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/Django9944/<REPO>/actions)
+[![CI](https://github.com/Django9944/<REPO>/actions/workflows/ci.yml/badge.svg)](https://github.com/Django9944/<REPO>/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Django9944/<REPO>?style=flat-square)](https://github.com/Django9944/<REPO>/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-%40angusyoung9944-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/953288159876239420)
