@@ -10,9 +10,9 @@ and labels before pushing local commits (or run `git pull --rebase` first).
 ### [One-line value proposition: who this helps and what core problem it solves]
 
 [![CI](https://github.com/Django9944/oss-starter-template/actions/workflows/ci.yml/badge.svg)](https://github.com/Django9944/oss-starter-template/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Django9944/<REPO>?style=flat-square)](https://github.com/Django9944/<REPO>/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-%40angusyoung9944-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/953288159876239420)
+[![Release](https://img.shields.io/github/v/release/Django9944/<REPO>)](https://github.com/Django9944/<REPO>/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-%40angusyoung9944-5865F2?logo=discord&logoColor=white)](https://discord.com/users/953288159876239420)
 
 **[简体中文](README.md) · English**
 
