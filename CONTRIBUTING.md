@@ -1,6 +1,6 @@
-# Contributing to <Project Name>
+# Contributing to {{PROJECT_NAME}}
 
-Thanks for helping build `<Project Name>`! Please review [VISION.md](VISION.md) and our [Code of Conduct](CODE_OF_CONDUCT.md) before proposing major changes so your effort aligns with the project scope and community standards.
+Thanks for helping build `{{PROJECT_NAME}}`! Please review [VISION.md](VISION.md) and our [Code of Conduct](CODE_OF_CONDUCT.md) before proposing major changes so your effort aligns with the project scope and community standards.
 
 ## Issue, PR & Support Routing
 

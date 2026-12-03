@@ -4,11 +4,11 @@ Action 自动完成占位符与标签初始化后再推送本地提交（或首�
 -->
 <div align="center">
 
-# <Project Name>
+# {{PROJECT_NAME}}
 
 ### <一句话精准定位：这个项目帮谁解决什么核心问题>
 
-[![CI](https://github.com/Django9944/<REPO>/actions/workflows/ci.yml/badge.svg)](https://github.com/Django9944/<REPO>/actions/workflows/ci.yml)
+[![CI](https://github.com/Django9944/oss-starter-template/actions/workflows/ci.yml/badge.svg)](https://github.com/Django9944/oss-starter-template/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Django9944/<REPO>?style=flat-square)](https://github.com/Django9944/<REPO>/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-%40angusyoung9944-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/953288159876239420)
@@ -22,20 +22,20 @@ Action 自动完成占位符与标签初始化后再推送本地提交（或首�
 </div>
 
 > [!IMPORTANT]
-> 请仅从官方仓库 [`Django9944/<REPO>`](https://github.com/Django9944/<REPO>) 与官方发布渠道安装 `<Project Name>`，核对发布校验和，警惕仿冒仓库或镜像包。
+> 请仅从官方仓库 [`Django9944/<REPO>`](https://github.com/Django9944/<REPO>) 与官方发布渠道安装 `{{PROJECT_NAME}}`，核对发布校验和，警惕仿冒仓库或镜像包。
 
 <!-- 添加产品架构图或交互截图后取消注释：
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png" />
-    <img src="docs/assets/hero-light.png" alt="<Project Name> demo" width="900" />
+    <img src="docs/assets/hero-light.png" alt="{{PROJECT_NAME}} demo" width="900" />
   </picture>
 </div>
 -->
 
 ---
 
-## Why <Project Name>?
+## Why {{PROJECT_NAME}}?
 
 用 2～3 句通俗语言说明它解决的真实场景痛点，以及相比现有方案的本质差异（例如本地优先、无锁定、结构化输出或可扩展架构）。
 

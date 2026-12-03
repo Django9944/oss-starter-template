@@ -60,9 +60,11 @@ jobs:
                   continue
               text = p.read_text(encoding="utf-8")
               updated = (
-                  text.replace("Django9944/<REPO>", f"{owner}/{repo}")
+                  text.replace("Django9944/oss-starter-template", f"{owner}/{repo}")
+                  .replace("Django9944/<REPO>", f"{owner}/{repo}")
                   .replace("<OWNER>", owner)
                   .replace("<REPO>", repo)
+                  .replace("{{PROJECT_NAME}}", title)
                   .replace("<Project Name>", title)
                   .replace("<package-name>", repo)
                   .replace("@Django9944", f"@{owner}")

@@ -1,4 +1,4 @@
-# <Project Name> Vision & Scope Guardrails
+# {{PROJECT_NAME}} Vision & Scope Guardrails
 
 > 本文档定义项目的长期产品方向、设计优先级以及“现阶段明确拒绝合并的内容边界”，用于在项目演进过程中保持核心精简与审查效率。
 

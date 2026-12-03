@@ -1,15 +1,15 @@
 <!--
 Template note: When creating a new repository via "Use this template", wait ~20 seconds
-for the one-shot "Bootstrap From Template" GitHub Action to initialize <Project Name>/<REPO>
+for the one-shot "Bootstrap From Template" GitHub Action to initialize {{PROJECT_NAME}}/<REPO>
 and labels before pushing local commits (or run `git pull --rebase` first).
 -->
 <div align="center">
 
-# <Project Name>
+# {{PROJECT_NAME}}
 
-### <One-line value proposition: who this helps and what core problem it solves>
+### [One-line value proposition: who this helps and what core problem it solves]
 
-[![CI](https://github.com/Django9944/<REPO>/actions/workflows/ci.yml/badge.svg)](https://github.com/Django9944/<REPO>/actions/workflows/ci.yml)
+[![CI](https://github.com/Django9944/oss-starter-template/actions/workflows/ci.yml/badge.svg)](https://github.com/Django9944/oss-starter-template/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Django9944/<REPO>?style=flat-square)](https://github.com/Django9944/<REPO>/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-%40angusyoung9944-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/953288159876239420)
@@ -23,20 +23,20 @@ and labels before pushing local commits (or run `git pull --rebase` first).
 </div>
 
 > [!IMPORTANT]
-> Install `<Project Name>` only from the official repository [`Django9944/<REPO>`](https://github.com/Django9944/<REPO>) and verified release channels. Verify release checksums and watch out for typosquatted packages or unofficial mirrors.
+> Install `{{PROJECT_NAME}}` only from the official repository [`Django9944/<REPO>`](https://github.com/Django9944/<REPO>) and verified release channels. Verify release checksums and watch out for typosquatted packages or unofficial mirrors.
 
 <!-- Uncomment after adding architecture diagram or product screenshot:
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png" />
-    <img src="docs/assets/hero-light.png" alt="<Project Name> demo" width="900" />
+    <img src="docs/assets/hero-light.png" alt="{{PROJECT_NAME}} demo" width="900" />
   </picture>
 </div>
 -->
 
 ---
 
-## Why <Project Name>?
+## Why {{PROJECT_NAME}}?
 
 Explain the real-world workflow pain point in 2–3 plain sentences and state how this project differs fundamentally from existing alternatives (e.g., local-first execution, zero vendor lock-in, structured output contracts, or extensible plugin boundaries).
 
